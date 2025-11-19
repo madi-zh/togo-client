@@ -19,10 +19,7 @@ export interface Task {
   subtasks: SubTask[];
 }
 
-export interface AiBreakdownResponse {
-  subtasks: string[];
-  priority: Priority;
-}
+
 
 export type FilterType = 'ALL' | 'ACTIVE' | 'COMPLETED';
 
